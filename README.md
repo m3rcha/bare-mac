@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **BareMac has been archived and succeeded by [Dial](https://github.com/m3rcha/dial).**
+>
+> This repository is kept read-only for historical reference. Follow active development at **[github.com/m3rcha/dial](https://github.com/m3rcha/dial)**.
+
 <p align="center">
   <img src="https://i.imgur.com/oLtk0Cx.png" width="160" alt="BareMac Logo"/>
 </p>
